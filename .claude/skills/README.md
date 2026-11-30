@@ -1,6 +1,6 @@
 # Claude용 설계·구현 지침 (Skill)
 
-ChatGPT용 지침 두 개(`generate-docs-from-request.md`, `implement-from-design-docs.md`)를 Claude Code skill 구조로 옮긴 것이다. 대상 모델은 Claude Opus 5.5와 Claude Fable 5.2다.
+기존 GPT용 설계·구현 지침을 Claude Code skill 구조로 옮긴 것이다. 대상 모델은 Claude Opus 5.5와 Claude Fable 5.2다.
 
 ## 구성
 
@@ -50,5 +50,5 @@ cp -R .claude/skills/design-docs .claude/skills/implement-from-design-docs ~/.cl
 
 ## 유지 관리
 
-- 원본 GPT용 파일은 저장소 루트에 그대로 남아 있다. 한쪽만 고치면 두 지침이 달라지므로, 앞으로는 이 폴더를 기준으로 관리하는 것을 권한다.
+- Codex용 지침은 [설계 문서 작성](../../.agents/skills/generate-docs-from-request/SKILL.md)과 [설계 문서 기반 구현](../../.agents/skills/implement-from-design-docs/SKILL.md)에 있다. 두 환경에 공통으로 적용할 규칙을 수정할 때는 Codex용 지침도 함께 확인한다.
 - 규칙을 추가할 때는 "최근 대부분의 세션에 도움이 되는가"를 먼저 따진다. 한 번의 실수를 영구 규칙으로 만들면 skill이 점점 보수적으로 변한다.
